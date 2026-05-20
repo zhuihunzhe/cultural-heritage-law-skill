@@ -1,0 +1,32 @@
+# System Requirements for Cultural Heritage Law Skill
+# ===================================================
+
+# --- Runtime Environment ---
+# Claude Code (CLI or IDE extension)
+# Minimum version: any version supporting Skill tool and WebSearch
+# Recommended: latest stable release
+
+# --- Network ---
+# Internet access required for:
+#   - WebSearch (real-time legal update verification)
+#   - Accessing official legal databases (flk.npc.gov.cn, ncha.gov.cn, etc.)
+
+# --- Optional: Git ---
+# Git is recommended for version tracking of knowledge base changes
+# Not required for basic skill usage
+
+# --- No Additional Packages ---
+# This skill requires no Python packages, npm packages, or other dependencies.
+# All agent logic is defined in Markdown files and executed by Claude Code natively.
+
+# --- Supported Platforms ---
+# Windows 10/11
+# macOS 11+
+# Linux (any modern distribution)
+
+# --- Disk Space ---
+# Minimal (~500 KB for all skill files)
+
+# --- Language ---
+# Input: Simplified Chinese, Traditional Chinese, or English
+# Output: Simplified Chinese (primary)
