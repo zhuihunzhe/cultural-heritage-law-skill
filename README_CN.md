@@ -4,6 +4,7 @@
 [![Status](https://img.shields.io/badge/status-active-green)](SKILL.md)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
+> [English Version / 英文版](README.md)
 中国文化遗产保护与利用法律法规综合智能系统 —— 一个面向文物法、非遗法、自然遗产法的 Claude Code 技能。
 
 ---

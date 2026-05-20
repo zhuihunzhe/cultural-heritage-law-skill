@@ -4,6 +4,8 @@
 [![Status](https://img.shields.io/badge/status-active-green)](SKILL.md)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
+> [中文版 / Chinese Version](README_CN.md)
+
 A comprehensive AI system for China's cultural heritage protection and utilization laws — a Claude Code skill covering relics law, intangible cultural heritage law, and natural heritage law.
 
 > Primary language: Simplified Chinese (简体中文). This README is provided for international users.
