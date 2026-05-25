@@ -40,6 +40,13 @@
 
 ## 快速开始
 
+### 安装
+
+1. 将本技能文件夹放入对应 agent 的 skills 目录中。
+2. 本技能依赖以下技能，请先安装：
+   - [`deep-research`](https://github.com/Imbad0202/academic-research-skills)
+   - [`academic-paper`](https://github.com/Imbad0202/academic-research-skills)
+
 ### 最小命令示例
 
 ```

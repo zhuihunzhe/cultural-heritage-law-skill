@@ -43,6 +43,13 @@ A comprehensive AI system for China's cultural heritage protection and utilizati
 
 ## Quick Start
 
+### Installation
+
+1. Place this skill folder (`cultural-heritage-law-skill`) into your agent's skills directory.
+2. This skill depends on the following skills — install them first:
+   - [`deep-research`](https://github.com/Imbad0202/academic-research-skills)
+   - [`academic-paper`](https://github.com/Imbad0202/academic-research-skills)
+
 ### Example Queries
 
 ```
